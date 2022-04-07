@@ -1,2 +1,2 @@
 # **Welcome to the Hockey-Player-Randomizer Wiki!**
-### _There's nothing here yet_
+### _Your One-Stop Shop for all things Hockey-Player-Randomizer_
