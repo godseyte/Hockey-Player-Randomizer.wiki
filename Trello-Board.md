@@ -1,4 +1,3 @@
-# **Trello Board**
 ### _For all your Trello-related needs_
 
 I'll be using the Trello board to stay organized, and it's public so that you can see all upcoming features and what's currently being worked on!
